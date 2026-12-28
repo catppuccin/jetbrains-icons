@@ -12,7 +12,7 @@
   "devDependencies": {
     "@types/node": "^24.13.3",
     "tsx": "^4.23.1",
-    "typescript": "7.0.2"
+    "typescript": "7.1.2"
   },
   "packageManager": "pnpm@12.10.1"
 }
